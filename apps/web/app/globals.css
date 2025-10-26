@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+  --card: 222 47% 15%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222 47% 15%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 276 84% 64%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 50% 20%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 210 50% 16%;
+  --muted-foreground: 216 20% 65%;
+  --accent: 275 90% 70%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 215 20% 25%;
+  --input: 215 20% 25%;
+  --ring: 275 90% 70%;
+  --radius: 0.75rem;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-xl shadow-glass;
+}
+
+.role-gradient-admin {
+  background: linear-gradient(135deg, #d946ef, #7c3aed);
+}
+
+.role-gradient-faculty {
+  background: linear-gradient(135deg, #10b981, #0d9488);
+}
+
+.role-gradient-student {
+  background: linear-gradient(135deg, #0ea5e9, #4f46e5);
+}
+
+.role-gradient-guardian {
+  background: linear-gradient(135deg, #f59e0b, #ea580c);
+}
+
+.role-gradient-superadmin {
+  background: linear-gradient(135deg, #f43f5e, #ef4444);
+}
